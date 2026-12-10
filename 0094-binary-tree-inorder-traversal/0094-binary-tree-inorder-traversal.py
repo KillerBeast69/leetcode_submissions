@@ -5,14 +5,16 @@
 #         self.left = left
 #         self.right = right
 class Solution:
-    def __init__(self):
-        self.result = []
+    def inorderTraversal(self, root: TreeNode | None) -> list[int]:
+        res = []
 
-    def inorderTraversal(self, root: Optional[TreeNode]) -> List[int]:
-        if root == None:
-            return self.result
-        self.inorderTraversal(root.left)
-        self.result.append(root.val)
-        self.inorderTraversal(root.right)
-        return self.result
-        
+        def dfs(node):
+            if not node:
+                return
+
+            dfs(node.left)
+            res.append(node.val)
+            dfs(node.right)
+
+        dfs(root)
+        return res
