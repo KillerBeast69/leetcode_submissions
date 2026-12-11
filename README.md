@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0337-house-robber-iii](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0337-house-robber-iii) |
 | [0543-diameter-of-binary-tree](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0743-network-delay-time](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0778-swim-in-rising-water) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/KillerBeast69/leetcode_submissions/tree/master/1325-delete-leaves-with-a-given-value) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0450-delete-node-in-a-bst](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0572-subtree-of-another-tree) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1325-delete-leaves-with-a-given-value](https://github.com/KillerBeast69/leetcode_submissions/tree/master/1325-delete-leaves-with-a-given-value) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/KillerBeast69/leetcode_submissions/tree/master/1448-count-good-nodes-in-binary-tree) |
@@ -472,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0145-binary-tree-postorder-traversal](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0155-min-stack) |
+| [0590-n-ary-tree-postorder-traversal](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/KillerBeast69/leetcode_submissions/tree/master/0853-car-fleet) |
